@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**250** solved · 204 problems · 3 labs · 43 math
+**251** solved · 204 problems · 3 labs · 44 math
 
 ![Coverage](./coverage.svg)
 
@@ -261,6 +261,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-10-08 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2026-10-08 | [solution](math/0027-statistical-inference) |
 | [The Four Fundamental Subspaces](https://www.deep-ml.com/math-problems/46) | medium | 2026-08-08 | [solution](math/0046-the-four-fundamental-subspaces) |
+| [Transformer Parameter Count: Base and Big](https://www.deep-ml.com/math-problems/235) | medium | 2026-11-29 | [solution](math/0235-transformer-parameter-count-base-and-big) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-10-08 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Bagging, Variance Reduction and Random Forests](https://www.deep-ml.com/math-problems/114) | hard | 2026-10-11 | [solution](math/0114-bagging-variance-reduction-and-random-forests) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-10-08 | [solution](math/0028-bayesian-methods) |

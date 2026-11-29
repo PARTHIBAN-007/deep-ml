@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:42:53.249Z",
+  "generated_at": "2026-11-29T08:14:36.392Z",
   "items": {
     "problem:42": {
       "kind": "problem",
@@ -3164,6 +3164,17 @@
       "last_pushed_at": "2026-11-28T15:42:51.757Z",
       "language": "python",
       "lines": 16
+    },
+    "math:235": {
+      "kind": "math",
+      "id": "235",
+      "title": "Transformer Parameter Count: Base and Big",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/235",
+      "path": "math/0235-transformer-parameter-count-base-and-big",
+      "first_solved_at": "2026-11-29T08:14:35.676Z",
+      "last_pushed_at": "2026-11-29T08:14:35.676Z"
     }
   }
 }
