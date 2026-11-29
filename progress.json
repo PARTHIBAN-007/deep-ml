@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:19:06.189Z",
+  "generated_at": "2026-11-29T08:49:53.102Z",
   "items": {
     "problem:42": {
       "kind": "problem",
@@ -3186,6 +3186,19 @@
       "path": "math/0133-attention-as-a-soft-dictionary-lookup",
       "first_solved_at": "2026-11-29T08:18:46.160Z",
       "last_pushed_at": "2026-11-29T08:18:46.160Z"
+    },
+    "problem:1383": {
+      "kind": "problem",
+      "id": "1383",
+      "title": "Bahdanau Additive Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1383",
+      "path": "problems/1383-bahdanau-additive-attention",
+      "first_solved_at": "2026-11-29T08:49:52.449Z",
+      "last_pushed_at": "2026-11-29T08:49:52.449Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
