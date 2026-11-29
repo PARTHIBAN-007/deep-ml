@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**254** solved · 206 problems · 3 labs · 45 math
+**255** solved · 206 problems · 3 labs · 46 math
 
 ![Coverage](./coverage.svg)
 
@@ -266,6 +266,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Four Fundamental Subspaces](https://www.deep-ml.com/math-problems/46) | medium | 2026-08-08 | [solution](math/0046-the-four-fundamental-subspaces) |
 | [Transformer Parameter Count: Base and Big](https://www.deep-ml.com/math-problems/235) | medium | 2026-11-29 | [solution](math/0235-transformer-parameter-count-base-and-big) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-10-08 | [solution](math/0008-vector-norms-and-linear-independence) |
+| [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-11-29 | [solution](math/0230-why-scale-by-sqrt-d-k) |
 | [Bagging, Variance Reduction and Random Forests](https://www.deep-ml.com/math-problems/114) | hard | 2026-10-11 | [solution](math/0114-bagging-variance-reduction-and-random-forests) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2026-10-08 | [solution](math/0028-bayesian-methods) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-10-08 | [solution](math/0016-eigendecomposition-and-svd) |
