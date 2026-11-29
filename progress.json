@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:14:36.392Z",
+  "generated_at": "2026-11-29T08:19:06.189Z",
   "items": {
     "problem:42": {
       "kind": "problem",
@@ -3175,6 +3175,17 @@
       "path": "math/0235-transformer-parameter-count-base-and-big",
       "first_solved_at": "2026-11-29T08:14:35.676Z",
       "last_pushed_at": "2026-11-29T08:14:35.676Z"
+    },
+    "math:133": {
+      "kind": "math",
+      "id": "133",
+      "title": "Attention as a Soft Dictionary Lookup",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/133",
+      "path": "math/0133-attention-as-a-soft-dictionary-lookup",
+      "first_solved_at": "2026-11-29T08:18:46.160Z",
+      "last_pushed_at": "2026-11-29T08:18:46.160Z"
     }
   }
 }
